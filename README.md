@@ -2,7 +2,7 @@
 
 Code and screenshots for my Dev.to article **"Python 101: Your Complete Beginner's Guide from Setup to Running Programs"**.
 
-📖 **Read the article:** [PASTE YOUR DEV.TO LINK HERE](https://dev.to/jkisutsa/-python-101-your-complete-beginners-guide-from-setup-to-running-programs-34hf)
+📖 **Read the article:** [https://dev.to/jkisutsa/-python-101-your-complete-beginners-guide-from-setup-to-running-programs-34hf]
 
 The article follows my first week of learning Python for data analytics: setting up tools, variables, data types, input and output, strings, operators, conditionals, and a small shop order summary project. Every code example and screenshot from the article is in this repository.
 
